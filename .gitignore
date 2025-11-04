@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Cache / model files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.log
+*.cache/
+.cache/
+
+# LangChain / model data
+*.faiss
+*.chroma
+chromadb/
+data/*.pdf
+embeddings/
+memory/

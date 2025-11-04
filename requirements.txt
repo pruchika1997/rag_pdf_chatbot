@@ -1,0 +1,18 @@
+# === Core Dependencies ===
+langchain>=0.3.0
+sentence-transformers>=2.2.2
+numpy>=1.24.0
+pypdf>=3.9.0
+PyPDF2
+langchain-text-splitters
+reportlab
+faiss-cpu>=1.7.4
+transformers>=4.44.0
+torch>=2.3.0
+
+
+# === Later (commented out until needed) ===
+# chromadb>=0.4.0           # for Chroma vector store
+# qdrant-client>=1.8.0      # for Qdrant exploration
+# redis>=5.0.0              # for Redis-based chat memory
+# streamlit>=1.30.0         # for frontend (optional)
